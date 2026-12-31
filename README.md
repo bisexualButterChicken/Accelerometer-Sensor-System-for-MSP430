@@ -1,6 +1,6 @@
 # Accelerometer-Sensor-System-for-MSP430
 This is the code to configure accelerometer and front distance sensor for custom daughterboard with a TI MSP430F5529 Launchpad. There's a single RGB light at the center of the daughterboard that changes color depending on the direction with the highest acceleration, so basically it indicates whichever way the board is facing. That same light was also configured to dim and shine according to the distance detected by the sensor, so the closer an object is to the sensor, the brighter it gets. For the light color, the values are X = red, Y = green, and Z = blue. 
 
-I meant to create this a few weeks ago right after I completed it but forgot l m a o so here it is.
+I meant to create this a few weeks ago right after I completed it but forgot l m a o so here it is. I also have a video of the accelerometer working. 
 
 I've included the datasheets for the sensor and accelerometer, and any necessary datasheets for the MSP430 can be found here: [MSP430F5529](https://www.ti.com/product/MSP430F5529?utm_source=google&utm_medium=cpc&utm_campaign=epd-tech-inno-dynpf_mcuproc-cpc-pf-google-ww_en_int&utm_content=prodfolddynamic&ds_k=DYNAMIC+SEARCH+ADS&dcm=yes&gclsrc=aw.ds&gad_source=1&gad_campaignid=23829795494&gbraid=0AAAAAC068F3nAvAo7WPS2CpTy6jWrHtNE&gclid=CjwKCAiA9NLZBhBGEiwAQgKKcjtXY8j-G-7aZa2QfV4Cu3Cnm5st5OUV9E65C4BZPsRcTnf-LyQfABoCbuYQAvD_BwE)
